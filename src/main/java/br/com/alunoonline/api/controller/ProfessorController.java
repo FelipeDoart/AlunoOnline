@@ -59,4 +59,5 @@ public class ProfessorController {
         var page = repository.findAllByAtivoTrue(paginacao).map(DadosListagemProfessor::new);
         return ResponseEntity.ok(page);
     }
+
 }
